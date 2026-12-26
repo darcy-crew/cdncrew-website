@@ -226,6 +226,9 @@ input,select,textarea{font-family:inherit;}
 .footer__col a{font-size:.875rem;color:rgba(255,255,255,.45);transition:color var(--fast) var(--ease);}
 .footer__col a:hover{color:var(--white);}
 .footer__bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.75rem;color:rgba(255,255,255,.25);}
+.footer__bottom a{color:rgba(255,255,255,.38);text-decoration:underline;text-underline-offset:.15em;text-decoration-color:rgba(255,255,255,.18);transition:color var(--fast) var(--ease),text-decoration-color var(--fast) var(--ease);}
+.footer__bottom a:hover{color:rgba(255,255,255,.7);text-decoration-color:rgba(255,255,255,.45);}
+.footer__credit{flex:1 0 100%;}
 
 .terms-body,.privacy-body{max-width:760px;margin:0 auto;}
 .terms-body h2,.privacy-body h2{font-family:var(--font-display);font-size:1.25rem;font-weight:400;letter-spacing:-.01em;margin:3rem 0 1rem;padding-top:3rem;border-top:1px solid var(--grey-2);color:var(--black);}
